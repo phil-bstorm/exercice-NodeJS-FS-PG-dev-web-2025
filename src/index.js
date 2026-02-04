@@ -7,7 +7,14 @@ const pathFile = path.join(__dirname, "..", "data", "gravityfalls.csv");
 
 // Créer une fonction "async" pour pouvoir utiliser "await"
 const main = async () => {
-  // TODO lecture de fichier
+  try {
+    // lecture de fichier
+    const data = await fs.readFile(pathFile, "utf-8");
+    console.log(data);
+  } catch (err) {
+    console.log("Une erreur s'est produite lors de la lecture du fichier");
+    console.error(err);
+  }
 };
 
 // Appel de la fonction main
