@@ -1,3 +1,8 @@
+// Charger les variables d'environnement qui se trouve dans le fichier .env
+require("dotenv").config();
+
+console.log(process.env);
+
 // Changer les modules
 const fs = require("fs").promises; // récupere la version "asynchrone" de FS avec .promises
 const path = require("path");
